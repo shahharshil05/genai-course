@@ -15,3 +15,16 @@ __pycache__/
 *.key
 secrets.json
 #Large data and model files
+data/
+*.CSV
+*. parquet
+*.pkl
+*.pt
+*.bin
+*.safetensors
+# OS files
+.DS_Store
+Thumbs.db
+# IDE files
+.vscode/
+.idea/
