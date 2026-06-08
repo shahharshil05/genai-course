@@ -1,1 +1,17 @@
+# Virtual environment
 genai_env/
+venv/
+.venv/
+env/
+# Python compiled files
+__pycache__/
+*.рус
+*.pyo
+*.pyd
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+#Environment variables and secrets
+.env
+*.key
+secrets.json
+#Large data and model files
